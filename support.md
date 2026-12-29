@@ -9,31 +9,19 @@ Send questions, problem reports and ideas to [ayers177@gmail.com](mailto:ayers17
 
 ## Getting started
 
-Open a demo song from the Songs list and press Play, or start a new song with a drum kit and a synth. The workspace has the song on top and the instrument below; drag the handle between them to give either more room.
+Open a demo from the Songs list and press Play, or start a new song with a drum kit and a synth. Drag the handle between the song and instrument to give either more room.
 
 ## Notes and drums
 
-- **Piano roll**
-
-   Draw puts notes down, Select picks them up to move, stretch, transpose or quantize, and Erase removes them. Pinch to zoom.
-- **Step grid**
-
-   tap a step to turn it on. Hold a row's name for its pad menu and Pattern menu.
-- **Pads**
-
-   hold a pad for Choose Sound, Rename Pad or Load Folder onto Pads.
+- In the piano roll, use Draw to add notes and Select to move, resize or quantize them. Use Erase to remove notes. Pinch to zoom.
+- In the step grid, tap a step to turn it on. Hold a row’s name for the pad and pattern menus.
+- Hold a pad to choose a sound, rename the pad or load a folder of sounds.
 
 ## Sounds
 
-- **Record**
-
-   press Record on an audio track. Hold Record for Record Moves, Count-in and Quantize Notes.
-- **Your own sounds**
-
-   bring in an MP3, M4A, WAV or AIFF from the Files app, onto a pad, the sampler or an audio track.
-- **Presets**
-
-   tap the preset name on an instrument's or effect's row to try presets while the song plays, and save your own.
+- Press Record on an audio track. Hold Record for Record Moves, Count-in and Quantize Notes.
+- Use Files to bring an MP3, M4A, WAV or AIFF into a pad, the sampler or an audio track.
+- Tap a preset name to try presets while the song plays or save your own.
 
 ## Separating a mix in version 2.1
 
