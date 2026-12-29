@@ -6,34 +6,42 @@ title: Privacy policy
 # Privacy policy
 
 **SC Studio** for iPhone and iPad<br>
-Effective December 20, 2026
+Effective December 29, 2026
 
-<p class="lead">The short version: SC Studio collects nothing about you. There's no SC Studio account, no analytics, no advertising and no tracking, and there is no SC Studio server. The app makes no network connections of its own.</p>
+<p class="lead">You can make music without an SC Studio account. The developer runs no SC Studio server and receives no automatic uploads of your audio, library or activity. SC Studio has no advertising, analytics SDK or tracking.</p>
 
 ## On your device
 
-Your songs, recordings, the sounds you bring in, your presets and your settings are kept in the app's own storage on your iPhone or iPad. Songs are in the app's folder, which you can see in the Files app. Deleting the app removes them. Like any app's data, they are part of your device's own backup if you make one; that backup is yours and Apple's, and the developer has no access to it.
+Your songs, recordings, samples, presets and settings are stored on your iPhone or iPad. Audio analysis, stem separation and editing run on the device. The app’s folder is visible in Files. You can delete songs and saved sounds, and turn off **Remember on this device** in Producer Tools to remove the saved session. Your device backup may include app data, depending on your settings. The developer cannot access your backups.
 
-## The microphone
+## Microphone, Photos and Files
 
-SC Studio uses the microphone only while you record, after you press Record, and iOS asks your permission the first time. Recordings are saved in the song on your device and go nowhere else.
+SC Studio requests microphone access for recording. You can change it in Settings. When you select a video or artwork, the app reads the item you choose. Saving a video to Photos can request permission to add media.
 
-## Your files
+You choose which files and folders the app can access. It can copy imported media into a song or your sound library. When you share or export a file, the recipient or service you choose handles that copy. A cloud storage provider may sync files you put in its folders.
 
-The app reads a sound file or a folder only when you choose it in the Files picker. It copies what you choose into your song. When you share or export a song, an MP3 or a WAV, it goes only where you send it.
+## Optional Plex connection in version 2.1
 
-## Diagnostics
+You can skip Plex entirely. If you choose to connect, you sign in on Plex’s website. SC Studio does not receive your Plex password. The app sends Plex a random client identifier saved in app preferences, the app name and platform, and requests the servers available to your account. It keeps an access token in the device’s Keychain. Local Network permission lets it reach a server on your network.
 
-The Diagnostics screen can write a log of how the audio is running (dropouts, the audio route, buffer size) to a folder you pick yourself. Nothing is written until you pick one, and the file goes only where that folder goes.
+Browsing and search requests go to the selected Plex Media Server. Previews stream audio and imports request an original file. These connections can use a Plex relay. Plex and the selected server may receive connection information such as your IP address, account and client identifiers, and details of requests. The owner of a shared server may see your activity. See the [Plex privacy policy](https://www.plex.tv/about/privacy-legal/) for Plex’s practices.
+
+Choose **Browse Plex music → Sign out on this device** to remove the saved Plex token. You can also manage authorized devices in your Plex account. Signing out leaves imported audio, saved sounds and projects on the device. You can delete those separately.
+
+## Optional desktop index
+
+If you use the separate SC Studio desktop analyzer, it connects to Plex separately and reads music to estimate tempo and key. The index includes server and library identifiers, track IDs, titles, artists, albums and musical estimates. It contains no audio or access tokens. Keep it in a private folder. If you choose iCloud Drive or another sync service, that service handles the file.
+
+You can import the index once or connect a folder so SC Studio can refresh the saved index when you open or return to it. **Remove index from device** removes the local index. You can delete the original separately in Files and manage any automatic scans on the computer.
+
+## Diagnostics and support
+
+Diagnostics can record audio performance, routing and app events on your device. You can choose a folder for a log or share a report. If you send a support email, the developer receives your address, message and any attachments you choose to send. Please leave passwords and tokens out of reports.
 
 ## Purchases
 
-If SC Studio offers a purchase, buying or restoring it goes through Apple's App Store with your Apple Account, under Apple's terms. Apple tells the app only that the purchase exists. No payment details, and nothing about who you are, reach the app or its developer.
-
-## Children
-
-SC Studio is not aimed at children and collects nothing from anyone.
+Apple handles purchases and restores through the App Store. SC Studio uses purchase information to unlock Unlimited Songs. The developer does not receive your payment details.
 
 ## Changes and contact
 
-If this policy changes, this page changes with it, with a new date. Questions: [ayers177@gmail.com](mailto:ayers177@gmail.com).
+This page shows the effective date of the latest changes. For questions or requests about information you have sent, contact [ayers177@gmail.com](mailto:ayers177@gmail.com).

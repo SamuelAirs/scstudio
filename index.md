@@ -5,14 +5,18 @@ title: SC Studio
 
 # SC Studio
 
-<p class="lead">A whole music studio on your iPhone and iPad, built for fingers: make a beat, play a synth, sample a sound with the microphone, arrange, mix and export an MP3.</p>
+<p class="lead">Make a beat, record a song or finish a mix on your iPhone or iPad.</p>
 
-- **A deep wavetable synth**: three oscillators, two filters, envelopes, LFOs, a modulation matrix and macros, with a Simple page to start from.
-- **Drums and sampling**: 16 pads, a step sequencer, a drum synth, and your own sounds from the microphone or the Files app.
-- **Writing and arranging**: a piano roll, a keyboard with scale lock, clips you can move, trim, split and loop, and the song's tempo, key and scale.
-- **Mixing**: faders, sends, buses, sidechain, automation, and seventeen effects including EQ, compression, reverb and delay.
-- **Export**: WAV and MP3.
+Play a wavetable synth, record into the sampler and build patterns on 16 drum pads. Edit notes in the piano roll, arrange clips and mix with effects and automation. Export a WAV, MP3 or individual tracks.
 
-No account, no ads, no tracking. Your songs stay on your device.
+## Producer Tools
+
+Start with a recording, a video from Photos or a mix from your computer. Trim a sample, compare versions, convert files or make a short video to share.
+
+## In version 2.1
+
+Separate a mix into vocals, drums, bass and other instruments on your device. Try a vocal over a different backing, find loops in Remix Studio and turn your own beat into an editable arrangement. Results vary with the recording.
+
+No SC Studio account, ads or tracking. The optional Plex connection in 2.1 uses a Plex account. Only import audio you have permission to use.
 
 [Support](support) · [Privacy](privacy)
