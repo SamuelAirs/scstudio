@@ -6,7 +6,7 @@ title: Privacy policy
 # Privacy policy
 
 **SC Studio** for iPhone and iPad<br>
-Effective December 29, 2026
+Effective January 2, 2027
 
 <p class="lead">You can make music without an SC Studio account. The developer runs no SC Studio server and receives no automatic uploads of your audio, library or activity. SC Studio has no advertising, analytics SDK or tracking.</p>
 
@@ -19,6 +19,16 @@ Your songs, recordings, samples, presets and settings are stored on your iPhone 
 SC Studio requests microphone access for recording. You can change it in Settings. When you select a video or artwork, the app reads the item you choose. Saving a video to Photos can request permission to add media.
 
 You choose which files and folders the app can access. It can copy imported media into a song or your sound library. When you share or export a file, the recipient or service you choose handles that copy. A cloud storage provider may sync files you put in its folders.
+
+## Optional Google Drive access in version 2.5
+
+You can use SC Studio without Google Drive. If you connect directly, you sign in with Google using your own account. Google handles your password. SC Studio uses the Google Drive file permission to work with files you choose or create with the app. It can read file names, sizes, types, versions and access permissions, request audio for previews and imports, and save a new copy of an export to My Drive or a folder you choose. It does not request access to your entire Drive.
+
+Requests go directly between your device and Google. Google receives connection and request details and any files you choose to upload. SC Studio uses this data only to provide the features you request. The developer does not receive your Drive files or access token. SC Studio keeps its access token in memory. Google may keep you signed in through the browser.
+
+Use **Disconnect and clear files** to end the local session. You can revoke access in [Google Account connections](https://myaccount.google.com/connections). Disconnecting leaves imported tracks, saved tabs and exported copies in place. Delete local copies in SC Studio or Files and cloud copies in Drive. When you use the system Files picker, the provider you choose handles sign-in and syncing.
+
+SC Studio’s use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ## Optional Plex connection in version 2.1
 
